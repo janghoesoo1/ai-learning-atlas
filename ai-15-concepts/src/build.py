@@ -4,6 +4,7 @@ import sys
 from pathlib import Path
 from draw import *
 import part1, part2, part3
+from extra import EXTRA
 
 HERE = Path(__file__).parent
 META = json.loads((HERE / 'meta.json').read_text())
@@ -81,15 +82,26 @@ def coverage():
 CSS = (HERE / 'page.css').read_text()
 
 
+def supplement(i):
+    if i not in EXTRA:
+        return ''
+    e = EXTRA[i]
+    pts = ''.join(f'<li>{escape(p)}</li>' for p in e['pts'])
+    links = ' · '.join(f'<a href="{escape(u)}">{escape(n)}</a>' for n, u in e['src'])
+    left = f'<p class="paid"><b>보충하지 못한 내용</b> {escape(e["left"])}</p>' if e['left'] else ''
+    return f'''<div class="extra"><h3>원문 외 보충</h3><p class="note">유료 구간의 주제를 공개된 공식 문서와 논문으로 채운 내용. 원문 저자의 설명과 다를 수 있음</p>
+{"".join(e["figs"])}{f"<ul>{pts}</ul>" if pts else ""}{left}<p class="src">보충 출처. {links}</p></div>'''
+
+
 def section(i, t):
     m = META[t['slug']]
     url = f'https://newsletter.systemdesign.one/p/{t["slug"]}'
     scope = '무료 공개 글, 전문 반영' if m['free'] else f'유료 글, 공개 구간(약 {m["pct"]}%)만 반영'
     pts = ''.join(f'<li>{escape(p)}</li>' for p in t['pts'])
-    paid = f'<p class="paid"><b>확인하지 못한 유료 구간</b> {escape(t["paid"])}</p>' if t['paid'] else ''
+    paid = f'<p class="paid"><b>원문의 유료 구간</b> {escape(t["paid"])}</p>' if t['paid'] else ''
     return f'''<section id="t{i}"><header><span class="num">{i}</span><div><h2>{escape(t["ko"])}</h2><p class="lead">{escape(t["lead"])}</p>
 <p class="src"><a href="{url}">{escape(m["title"])}</a><br>{escape(m["by"])} · {m["date"]} · {scope}</p></div></header>
-{"".join(t["figs"])}<div class="pts"><h3>더 챙길 내용</h3><ul>{pts}</ul>{paid}</div></section>'''
+{"".join(t["figs"])}<div class="pts"><h3>더 챙길 내용</h3><ul>{pts}</ul>{paid}</div>{supplement(i)}</section>'''
 
 
 def build():
@@ -117,6 +129,7 @@ def build():
 <li>수집 시점 반응. 조회 29,050, 좋아요 481, 북마크 602, 리포스트 98, 인용 6, 답글 32</li>
 <li>게시글의 마지막 질문. "이 목록에 더 넣어야 할 내용은 무엇인가"</li>
 <li>본문 수치와 사례는 각 원문의 주장이며 1차 출처까지 따로 검증하지 않음. 광고와 저자 홍보 문구는 제외</li>
+<li>"원문 외 보충"은 유료 본문을 읽은 것이 아니라 같은 주제의 공식 문서와 논문을 정리한 내용. 2026년 12월 31일 확인</li>
 <li>원문 안의 불일치 1건. 실패 10%를 반영한 성공 대화당 비용이 본문은 0.071달러, 그림은 0.072달러</li></ul>
 {coverage()}</section>
 </main></body></html>'''
