@@ -1,0 +1,107 @@
+{
+ "multi-agent-system": {
+  "title": "Multi-Agent Architectures, Clearly Explained",
+  "date": "2026-04-30",
+  "by": "Neo Kim",
+  "free": false,
+  "pct": 29
+ },
+ "how-rag-works": {
+  "title": "RAG - A Deep Dive",
+  "date": "2026-03-23",
+  "by": "Neo Kim, Eric Roby",
+  "free": false,
+  "pct": 60
+ },
+ "llm-fine-tuning-guide-with-lora-and-qlora": {
+  "title": "Fine Tuning: A Deep Dive",
+  "date": "2026-08-24",
+  "by": "Neo Kim, Dimple Sharma",
+  "free": false,
+  "pct": 27
+ },
+ "llm-concepts": {
+  "title": "Everything You Need to Know to Understand How LLMs Like ChatGPT Actually Work",
+  "date": "2025-11-03",
+  "by": "Neo Kim, Louis-François Bouchard",
+  "free": true,
+  "pct": 100
+ },
+ "how-mcp-works": {
+  "title": "MCP - A Deep Dive",
+  "date": "2025-12-26",
+  "by": "Eric Roby, Neo Kim",
+  "free": false,
+  "pct": 48
+ },
+ "context-engineering-vs-prompt-engineering": {
+  "title": "Context Engineering vs Prompt Engineering",
+  "date": "2026-03-03",
+  "by": "Neo Kim, Cloud Girl",
+  "free": true,
+  "pct": 100
+ },
+ "agentic-design-patterns": {
+  "title": "9 Agentic Patterns, Simply Explained",
+  "date": "2026-04-22",
+  "by": "Neo Kim",
+  "free": false,
+  "pct": 38
+ },
+ "ai-agent-memory": {
+  "title": "AI Agents: State, Memory, Consistency - A Deep Dive",
+  "date": "2026-05-17",
+  "by": "Neo Kim, Sivasankar Natarajan",
+  "free": true,
+  "pct": 100
+ },
+ "what-is-a-vector-database": {
+  "title": "Vector Database - A Deep Dive",
+  "date": "2026-04-25",
+  "by": "Maxine Meurer, Neo Kim",
+  "free": false,
+  "pct": 49
+ },
+ "agent-to-agent-protocol": {
+  "title": "A2A Protocol - Deep Dive",
+  "date": "2026-06-26",
+  "by": "Eric Roby, Neo Kim",
+  "free": false,
+  "pct": 36
+ },
+ "llm-inference-cost-optimization": {
+  "title": "How to Scale an “AI App” to 1 Million Users in Production",
+  "date": "2026-10-12",
+  "by": "Louis-François Bouchard, Neo Kim",
+  "free": false,
+  "pct": 37
+ },
+ "how-do-ai-agents-work": {
+  "title": "I struggled with AI agents until I built an incident response agent",
+  "date": "2026-03-18",
+  "by": "Neo Kim, Fran Soto",
+  "free": true,
+  "pct": 100
+ },
+ "fine-tuning-small-language-models": {
+  "title": "Vertical Small LLMs: A Deep Dive",
+  "date": "2026-08-03",
+  "by": "Neo Kim, KUKESHAJANTH KODESWARAN",
+  "free": false,
+  "pct": 53
+ },
+ "llm-evals": {
+  "title": "29 LLM Evaluation Concepts Every Engineer Needs to Know",
+  "date": "2026-04-27",
+  "by": "Anshuman Mishra, Neo Kim",
+  "free": true,
+  "pct": 100
+ },
+ "ai-agents-explained": {
+  "title": "What Makes an AI Agent Different From ChatGPT?",
+  "date": "2026-01-05",
+  "by": "Sairam Sundaresan, Neo Kim",
+  "free": false,
+  "pct": 67
+ }
+}

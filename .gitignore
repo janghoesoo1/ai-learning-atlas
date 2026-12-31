@@ -1,0 +1,6 @@
+.omc/
+.claude/
+__prompts/
+__pycache__/
+.DS_Store
+.env*
